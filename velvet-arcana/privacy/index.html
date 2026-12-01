@@ -14,7 +14,7 @@
 
 <h1>Privacy Policy</h1>
 <div class="meta"><strong>Velvet Arcana</strong> (the “App”) · Operated by <strong>FluxoGen</strong> (“we”, “us”)<br>
-Effective date: 26 November 2026 · Applies to the closed test and early releases</div>
+Effective date: [LAUNCH DATE]</div>
 
 <div class="box"><strong>In short</strong>
 <ul>
@@ -22,7 +22,6 @@ Effective date: 26 November 2026 · Applies to the closed test and early release
 <li>If you buy a plan, <strong>Google Play takes the payment</strong>. We never see your card, UPI or bank details.</li>
 <li>Your journal and settings are stored on your device.</li>
 <li>If you ask for an AI reading, your question, impressions and the cards drawn are sent over HTTPS to an AI provider so it can write the reading.</li>
-<li><strong>During the closed test</strong>, we also keep a private copy of readings and saved journal entries, together with your IP address, so we can review reading quality. We delete it when the test ends.</li>
 <li>No advertising. No analytics or crash-reporting SDKs.</li>
 </ul></div>
 
@@ -40,7 +39,6 @@ Effective date: 26 November 2026 · Applies to the closed test and early release
 <li>Spread layouts you made yourself</li>
 <li>A reading still being written: its ticket and what you entered for it. The App removes it when the reading arrives, or after three hours</li>
 <li>If you have an account, your sign-in, so you stay logged in</li>
-<li>During the closed test, journal copies waiting to be sent to the quality log described in 2.3</li>
 <li>Small technical flags the App needs to run, such as whether onboarding is complete</li>
 </ul>
 <p>We do not add extra encryption beyond what Android already provides for app-private storage. Anyone with unlocked access to your phone may be able to read this data. Uninstalling the App deletes it from the phone.</p>
@@ -57,15 +55,8 @@ Effective date: 26 November 2026 · Applies to the closed test and early release
 <p>Our relay holds a finished reading only until the App collects it, and for at most about two and a half hours if it never does, then deletes it.</p>
 <p>Our relay uses your IP address to rate-limit requests and to protect the service from abuse. It counts how many readings each network address asks for, and what they cost, per day. Those counts hold no words from your question or reading and are kept for 35 days.</p>
 
-<h3>2.3 Closed-test quality log</h3>
-<p>While the App is in closed testing, we run a <strong>private development log</strong> on our backend (hosted on Supabase). It contains:</p>
-<ul>
-<li>the full request sent to the AI provider (your question, impressions and draw facts) and the reading that came back;</li>
-<li>a copy of each journal entry when you save or update it;</li>
-<li>the IP address the request came from, the time, and which model was used.</li>
-</ul>
-<p>We use it to review the quality and safety of readings and to improve the App’s own reading method and checks. It is not shown to other testers, not sold, and not used for advertising. <strong>We delete this log when the closed test ends.</strong> This behaviour will change before any public release, and we will update this policy and the in-app notice first.</p>
-<p>Because the log is keyed to an IP address rather than an account, we usually cannot tell which entries are yours. If you want something removed, email us with the approximate date and time of your session and we will do what we can.</p>
+<h3>2.3 Closed-test quality log (ended)</h3>
+<p>During the closed test, from October 2026, we kept a private development log of AI requests, readings and journal copies, with IP addresses, to review reading quality. That test has ended: the log was switched off and deleted on [LAUNCH DATE]. We no longer keep copies of your questions, impressions, readings or journal.</p>
 
 <h3>2.4 App update check</h3>
 <p>The App may ask our backend for a small public setting (the minimum and latest app version) so we can tell you when an update is available. This request does not include your journal. As with any internet request, our host sees your IP address.</p>
@@ -80,7 +71,6 @@ Effective date: 26 November 2026 · Applies to the closed test and early release
 <li>the per-address counts described in 2.2, which hold no words and are kept for 35 days;</li>
 <li>any reading you reported, with your note (see 2.8), kept until we have reviewed it;</li>
 <li>a reading our relay was still writing for you, deleted within about two and a half hours;</li>
-<li>during the closed test, the quality log described in 2.3, deleted when the test ends;</li>
 <li>if you bought or used a plan, the coded free-reading count described in 2.7.</li>
 </ul>
 <p>If you cannot open the App, follow <a href="/legal/velvet-arcana/delete-account/">how to delete your account</a>.</p>
@@ -115,7 +105,7 @@ Effective date: 26 November 2026 · Applies to the closed test and early release
 <div class="table-wrap"><table>
 <tr><th>Who</th><th>What they receive</th><th>Why</th></tr>
 <tr><td>AI model provider (e.g. Anthropic)</td><td>Question, impressions, draw facts</td><td>To write your reading</td></tr>
-<tr><td>Supabase (our backend host)</td><td>Request details, IP address, and during the closed test the quality log above</td><td>To run the relay, rate-limit abuse and review quality</td></tr>
+<tr><td>Supabase (our backend host)</td><td>Request details and IP address</td><td>To run the relay and rate-limit abuse</td></tr>
 <tr><td>RevenueCat (purchase service)</td><td>Random account identifier, what you bought, IP address</td><td>To confirm your purchase and your plan</td></tr>
 <tr><td>Google (Play Store, Android backup)</td><td>Install and device information, your payment, and any backup you turn on, under Google’s own policies</td><td>Distribution, payment and your own backups</td></tr>
 </table></div>
@@ -126,14 +116,13 @@ Effective date: 26 November 2026 · Applies to the closed test and early release
 <p>Where the law asks for a reason (a “legal basis”), we rely on:</p>
 <ul>
 <li><strong>Providing the service you ask for</strong>: sending your question, impressions and draw to the AI provider to write the reading, and, if you buy a plan, recording it so it works;</li>
-<li><strong>Legitimate interests</strong>: rate-limiting and abuse protection, and, during the closed test, reviewing reading quality and safety;</li>
+<li><strong>Legitimate interests</strong>: rate-limiting and abuse protection;</li>
 <li><strong>Your choice</strong>: you decide whether to type a question or impressions and whether to request a reading at all.</li>
 </ul>
 
 <h2>5. How long we keep it</h2>
 <ul>
 <li><strong>On your device:</strong> until you delete the App or clear its data.</li>
-<li><strong>Closed-test quality log:</strong> until the closed test ends, then deleted.</li>
 <li><strong>Account and plan:</strong> until you delete your account, except the coded free-reading count, which we keep so free readings cannot be claimed again.</li>
 <li><strong>Per-address counts:</strong> how many readings each IP address asked for, and what they cost, per day. They hold no reading content and are kept for 35 days.</li>
 <li><strong>A reading being written:</strong> until the App collects it, and at most about two and a half hours.</li>
@@ -156,16 +145,17 @@ Effective date: 26 November 2026 · Applies to the closed test and early release
 <p>Our backend host and AI providers may process data in the United States or other countries. Where the law requires safeguards for such transfers, we rely on the safeguards our providers offer, such as standard contractual clauses.</p>
 
 <h2>9. Security</h2>
-<p>All network requests use HTTPS, and provider API keys are kept on our server. Access to the closed-test log is limited to our team. No system is perfectly secure. A lost phone, a compromised backup or a provider incident could expose data.</p>
+<p>All network requests use HTTPS, and provider API keys are kept on our server. No system is perfectly secure. A lost phone, a compromised backup or a provider incident could expose data.</p>
 
 <h2>10. Changes</h2>
-<p>When the App changes in ways that affect your data (for example accounts, cloud sync, analytics, or the end of the closed test), we will update this policy and change the date at the top. For material changes we will also tell you in the App. Earlier versions are listed below.</p>
+<p>When the App changes in ways that affect your data (for example cloud sync or analytics), we will update this policy and change the date at the top. For material changes we will also tell you in the App. Earlier versions are listed below.</p>
 
 <h2>11. Contact</h2>
 <p>FluxoGen<br><a href="mailto:fluxogentechnologies@gmail.com">fluxogentechnologies@gmail.com</a></p>
 
 <h2>Version history</h2>
 <ul>
+<li><strong>[LAUNCH DATE]</strong>: the closed test ended. The quality log is switched off and deleted, and this policy no longer describes it as running.</li>
 <li><strong>26 November 2026</strong>: listed everything the App keeps on the phone; said exactly what deleting an account removes and what stays; added reading reports, how long a reading being written is held, and that per-address counts are kept 35 days.</li>
 <li><strong>23 November 2026</strong>: added accounts (Google and email sign-in, account deletion) and paid plans (Google Play and RevenueCat, plan and usage records, the coded free-reading count).</li>
 <li><strong>2 October 2026</strong>: first version, for the closed test.</li>
