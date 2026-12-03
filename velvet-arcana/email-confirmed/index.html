@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Email confirmed — Velvet Arcana</title>
+<meta name="description" content="Your Velvet Arcana email address is confirmed.">
+<link rel="icon" type="image/png" href="/legal/assets/favicon.png">
+<link rel="stylesheet" href="/legal/assets/legal.css">
+</head>
+<body><main>
+<header class="brand">
+<a class="logo" href="/legal/"><img src="/legal/assets/fluxogen-mark.png" width="40" height="41" alt=""><span>FluxoGen</span></a>
+<nav aria-label="Legal documents"><a href="/legal/velvet-arcana/privacy/">Privacy Policy</a><a href="/legal/velvet-arcana/terms/">Terms of Service</a></nav>
+</header>
+
+<!-- Supabase sends people here after they tap the link in the sign-up email.
+     A good link arrives with ?code=…; an expired or used one with
+     error_description in the query or the #fragment. Nothing is sent anywhere. -->
+<section id="ok">
+<h1>Your email is confirmed</h1>
+<div class="box">
+<p style="margin:0">Go back to <strong>Velvet Arcana</strong> and sign in with your email and password.</p>
+</div>
+<p>You can close this page.</p>
+</section>
+
+<section id="failed" hidden>
+<h1>This link didn't work</h1>
+<div class="box">
+<p style="margin:0">It may have expired or already been used. If you have already confirmed, just sign in to <strong>Velvet Arcana</strong>.</p>
+</div>
+<p>Otherwise, open the app and sign up again with the same email to get a new link.</p>
+</section>
+
+<p>Need help? Email <a href="mailto:fluxogentechnologies@gmail.com">fluxogentechnologies@gmail.com</a>.</p>
+
+<footer>© 2026 FluxoGen · Velvet Arcana · <a href="mailto:fluxogentechnologies@gmail.com">fluxogentechnologies@gmail.com</a></footer>
+</main>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search + "&" + location.hash.replace(/^#/, ""));
+  if (params.get("error") || params.get("error_description") || params.get("error_code")) {
+    document.getElementById("ok").hidden = true;
+    document.getElementById("failed").hidden = false;
+  }
+  // Drop the one-time code from the address bar so it isn't shared or bookmarked.
+  if (location.search || location.hash) history.replaceState(null, "", location.pathname);
+})();
+</script>
+</body></html>
